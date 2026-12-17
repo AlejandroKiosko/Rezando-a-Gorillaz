@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Mountain: cómo entender otra cultura con un álbum</title>
+<meta name="claude:search" content="Sitio en español que analiza el álbum The Mountain de Gorillaz y sus referencias culturales de la India. Tiene una portada con contexto e instrumentos y una subpágina para cada una de las 15 canciones.">
+<link href="https://fonts.googleapis.com/css2?family=Yatra+One&family=Mukta:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#101F20;--fg:#D6AF6B;--ac:#B6935F;--sun:#D6AF6B;--line:#57513C;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--fg);font:1.08rem/1.65 Mukta,sans-serif}
+main,nav,footer{max-width:46rem;margin:auto;padding:1rem 1.2rem}
+h1,h2,h3{font-family:'Yatra One',serif;font-weight:400;line-height:1.15}
+h1{font-size:clamp(2.6rem,10vw,5rem);margin:1rem 0}
+h2{font-size:1.8rem;margin:2.5rem 0 .6rem}
+a{color:var(--ac)}
+a:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+nav{display:flex;gap:1.2rem;flex-wrap:wrap}
+body>nav{max-width:none;justify-content:center;background:#0F0907;border-bottom:3px solid #9A8156}
+footer{border-top:1px solid #57513C;color:#9A8156}
+h2{color:#B6935F}
+dl{background:#2E3830;padding-top:.8rem;padding-bottom:.4rem}
+dt{color:#D6AF6B}
+.peak{height:9rem;background:linear-gradient(#9A8156 30%,#7B6D4D 30% 52%,#57513C 52% 74%,#2E3830 74%);clip-path:polygon(0 100%,18% 55%,27% 68%,50% 4%,66% 52%,76% 40%,100% 100%);position:relative}
+.peak:after{content:"";position:absolute;inset:0;background:var(--sun);clip-path:polygon(50% 4%,55.5% 22%,51% 18%,48% 27%,44.5% 20%)}
+ol{list-style:none;padding:0}
+li a{display:flex;gap:1rem;padding:.55rem 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--fg);font:1.3rem 'Yatra One',serif}
+li a span{width:2rem;color:var(--ac)}
+li a:hover{color:var(--ac)}
+dl{border-left:4px solid var(--sun);padding-left:1rem}
+dt{font-weight:700}dd{margin:0 0 .5rem}
+.pn{display:flex;justify-content:space-between;gap:1rem;margin-top:3rem;flex-wrap:wrap}
+main img{display:block;max-width:100%;height:auto;margin:1rem auto}
+body{background:linear-gradient(rgba(16,31,32,.86),rgba(16,31,32,.86)),url("Pagina%20gorillaz/Background%20pagina%20de%20gorillaz.jpg") center/cover fixed,#101F20;min-height:100vh}
+</style>
+</head>
+<body>
+<nav><a href="#inicio">Inicio</a><a href="#canciones">Canciones</a><a href="#cultura">Cultura</a><a href="#fuentes">Fuentes</a></nav>
+<main id="app"></main>
+<footer><small>Alejandro Combariza Fernández. Comunicación Visual II, Universidad Nacional de Colombia, 2026.</small></footer>
+<script>
+const SA="Sitar|Anoushka Shankar",BA="Bansuri|Ajay Prasanna",SR="Sarod|Amaan y Ayaan Ali Bangash",PE="Percusión|Viraj Acharya",CO="Voces|The Mountain Choir";
+// [título, resumen, créditos, [[subtítulo, texto]]]
+const S=[
+["The Mountain","La canción de apertura: una contemplación sobre la muerte, la memoria y la continuidad de la existencia.",[BA,SA,SR,PE,"Voz hablada|Dennis Hopper","Violín|Charlotte Saluste-Bridoux"],[
+["Contexto","Compuesta por Damon Albarn, Ajay Prasanna y Anoushka Shankar. Albarn y Jamie Hewlett atravesaron la muerte de sus padres durante el desarrollo del disco, y sus viajes por India influyeron en una mirada del duelo distinta a la occidental."],
+["La montaña como metáfora","El ascenso representa la vida, sus dificultades y transformaciones; la cima, el tránsito hacia lo desconocido. Hewlett ha explicado que la montaña es una metáfora de la vida y que su cima se relaciona con la reencarnación."],
+["Sonido","Es mayoritariamente instrumental, pausada y atmosférica. Los instrumentos indios no son decoración: sostienen la identidad de la obra y evocan un ritual, una meditación o un viaje."],
+["Memoria","La voz de Dennis Hopper viene de la grabación usada en «Fire Coming Out of the Monkey’s Head» (Demon Days, 2005). Una persona fallecida vuelve a estar presente en una obra nueva."],
+["Interpretación","Presenta la muerte no solo desde el dolor, sino también con serenidad, belleza y aceptación. Admite conexiones con el hinduismo y el budismo, sin atribuirle una doctrina específica."]]],
+["The Moon Cave","Una mirada íntima a la identidad que cambia, la memoria y la dificultad de soltar el pasado.",["Voces|Asha Puthli y Bobby Womack","Voz|Jalen Ngonda","Rap|Black Thought y Dave Jolicoeur","Instrumentos|Bansuri, sitar, cuerdas y arpa"],[
+["Lo que plantea","Hay tensión entre el deseo de cambiar y el temor de convertirse en alguien que no se quería ser. Lavar el perfume del cuerpo puede leerse como desprenderse de lo que identifica a una persona."],
+["Sonido","Mezcla soul, hip-hop e instrumentación de influencia india. El paso al rap lleva de la introspección a una expresión más expansiva."],
+["Símbolos y cultura","La cueva es un espacio interior de memoria; la luna, lo cíclico y cambiante. Se ha relacionado con el libro The Mind in the Cave, de David Lewis-Williams, sobre el origen de la creatividad. Es una lectura interpretativa, no una explicación oficial."]]],
+["The Happy Dictator","El bansuri y la percusión india conviven con el art-pop de Sparks.",[BA,PE,"Colaboración|Sparks"],[
+["El bansuri","Su sonido cálido aporta una referencia india. Aunque se asocia con Krishna, su presencia no implica que la canción tenga un sentido religioso."],
+["Ritmo","Las músicas clásicas indias organizan patrones en ciclos llamados tala. Los créditos no dicen qué instrumento toca Acharya."]]],
+["The Hardest Thing","El bansuri se integra con cuerdas y trompeta.",[BA,"Cuerdas|Demon Strings","Trompeta|Chris Storr"],[
+["Diálogo de timbres","El timbre suave y aireado del bansuri entra en un arreglo occidental sin perder su identidad. La conexión cultural es instrumental, sin una intención religiosa confirmada."]]],
+["Orange County","El sitar dialoga con la producción electrónica.",[SA,"Producción|Bizarrap","Voz|Kara Jackson"],[
+["El sitar","Es central en la música hindustani, donde interpreta ragas. Eso no significa que esta canción esté construida sobre un raga: Shankar ha explicado que en el álbum lo usa de forma flexible."],
+["Transmisión cultural","Anoushka, hija de Ravi Shankar, no aporta solo un sonido: es una intérprete formada en la tradición que la lleva a un contexto global."]]],
+["The God of Lying","Bansuri y percusión india sobre una base dub, con IDLES.",[BA,PE,"Colaboración|IDLES"],[
+["Mezcla de tradiciones","La referencia india se integra en un género de origen jamaicano y en una colaboración de rock británico."],
+["Mumbai","La grabación allí muestra la participación de estudios de la India en el álbum."]]],
+["The Empty Dream Machine","Sitar y percusión india junto al rock y el hip-hop.",[SA,PE,"Guitarra eléctrica|Johnny Marr","Rap|Black Thought"],[
+["Sonido","El sitar aporta melodías y texturas que se entrelazan con la guitarra y la electrónica. Shankar ha contado que respondió a las composiciones con inflexiones e improvisaciones, sin seguir necesariamente ragas clásicos."],
+["Percusión","Los créditos consultados no precisan el instrumento, así que no puede afirmarse que sea tabla."]]],
+["The Manifesto","Una de las presencias más amplias de músicos de la India en el álbum.",[BA,"Tabla|Bharat Singh",SR,PE,CO,"Metales|Hindu Jea Band Jaipur","Colaboración|Trueno y Proof"],[
+["Ritmo y melodía","La tabla, un par de tambores, se organiza en ciclos (tala). El sarod permite deslizamientos y ornamentos continuos."],
+["Coro y metales","El coro reúne voces indias y la Hindu Jea Band trae una tradición de conjunto de Jaipur, Rajastán."],
+["Interpretación","La participación india no es decorativa: abarca melodía, ornamentación, ritmo e interpretación colectiva."]]],
+["The Plastic Guru","Sitar, coro indio y el paisaje de Haridwar.",[SA,CO,"Guitarra eléctrica|Johnny Marr"],[
+["Haridwar","La canción se grabó parcialmente en Mumbai y en Haridwar, ciudad de peregrinación junto al Ganges. Esto no demuestra que incorpore rituales de la ciudad."],
+["Voces","Los créditos no especifican una técnica vocal hindustani, por lo que no se le atribuye un estilo."]]],
+["Delirium","Una conexión india discreta, centrada en la percusión y la grabación.",[PE],[
+["Alcance","Parte se grabó en Island City Studios, Mumbai. No se acreditan sitar, sarod ni bansuri, ni hay referencias religiosas explícitas. El lugar de grabación, por sí solo, no es una referencia cultural."]]],
+["Damascus","Una canción de identidad principalmente siria y árabe.",["Voz|Omar Souleyman","Voz|Yasiin Bey",PE],[
+["Siria en primer plano","Souleyman está vinculado al dabke y a la música electrónica de baile siria."],
+["El vínculo indio","Es secundario: la percusión de Acharya y la grabación parcial en Mumbai."]]],
+["The Shadowy Light","Lengua, voces, instrumentos y paisaje: una de las conexiones más profundas con India.",["Voz|Asha Bhosle",SR,BA,CO],[
+["Asha Bhosle","Es célebre como cantante de playback del cine hindi: graba canciones que luego los actores interpretan en pantalla."],
+["El hindi","Aparecen imágenes como naiyya (barca), maanjhi (barquero) y us paar (la otra orilla). Cruzar un río es una metáfora espiritual de tránsito y transformación."],
+["Rishikesh","Parte se grabó en esta ciudad a orillas del Ganges, conocida por sus ashrams y centros de yoga."]]],
+["Casablanca","Voces y percusión indias en un entorno de guitarras y cuerdas.",[CO,PE,"Guitarra eléctrica|Johnny Marr","Cuerdas|Demon Strings"],[
+["Colaboración","No incluye sitar, sarod ni bansuri. La presencia india es secundaria frente a otras canciones, y los créditos no detallan una técnica vocal tradicional."]]],
+["The Sweet Prince","Bansuri y sitar se encuentran con la guitarra y el arpa.",[BA,SA,"Guitarra eléctrica|Johnny Marr","Arpa|Olivia Jageurs","Voz|Kara Jackson"],[
+["Encuentro","El sitar dialoga con el rock británico a través de una artista formada en su tradición."],
+["Lugar","Se grabó en parte en Mumbai y Rishikesh. No hay una referencia religiosa explícita confirmada en los créditos."]]],
+["The Sad God","El cierre del álbum, con sitar, bansuri y coro.",[SA,BA,CO,"Voz|Black Thought"],[
+["Autoría","Anoushka Shankar es también coautora, así que su aporte va más allá de la interpretación."],
+["Símbolos","El bansuri se asocia iconográficamente con Krishna, pero eso no confirma una intención religiosa en la canción."]]]];
+const V={0:"a2IdAW2A1ug",2:"MG_npaLydKg",3:"M910sjgb3gk",4:"M910sjgb3gk",5:"kJChWUcesJ4",7:"6JIv1l96zN0",10:"BrPffpg9KFM"};
+const D="Pagina%20gorillaz/",I=["The mountain","The moon Cave","Happy dictator","The hardest thing","Orange County","The God of lying","The empty dream machine","Manifesto","The plastic guru","Delirium","Damascus","Shadowy light","Casablanca","The sweet prince","The sad God"];
+const sec=a=>a.map(x=>`<h2>${x[0]}</h2><p>${x[1]}</p>`).join("");
+const lista=()=>`<h2>Las 15 canciones</h2><ol>${S.map((s,i)=>`<li><a href="#cancion-${i+1}"><span>${i+1}</span>${s[0]}</a></li>`).join("")}</ol>`;
+let cultura=`<h1>Cultura</h1>`+sec([
+["Hinduismo","Tradición diversa originaria de la India. Brahman es la realidad suprema; Brahma, Vishnu y Shiva se asocian con creación, preservación y destrucción. El karma y el samsara (ciclo de nacimiento y muerte) conducen a la meta: moksha, la liberación (Luarte Correa, 2012)."],
+["Budismo","Nace de las enseñanzas de Siddhartha Gautama. Busca comprender y superar el sufrimiento mediante las Cuatro Nobles Verdades, la meditación y la compasión, hasta el nirvana (Dalai Lama, 2018)."],
+["Sufismo","Es la tercera tradición que este proyecto identifica en el cruce espiritual del álbum, junto al hinduismo y el budismo."],
+["Música hindustani","Tradición clásica del norte de la India, de raíces védicas e influencia persa. Improvisa sobre estructuras melódicas y rítmicas, transmitidas de gurú a discípulo."],
+["Sitar","Cuerda pulsada con mástil largo, caja de calabaza, 18 a 21 cuerdas (varias simpáticas) y trastes móviles. Se toca con el mizrab y permite estirar la nota (meend)."],
+["Bansuri","Flauta transversal de bambú con 6 o 7 orificios, ligada a Krishna. Pannalal Ghosh y Hariprasad Chaurasia la consolidaron como instrumento solista."],
+["Sarod","Laúd sin trastes, de mástil metálico y membrana de piel, con 17 a 25 cuerdas. Su sonido es profundo y cercano a la voz."]]);
+cultura=cultura.replace("<h2>Bansuri</h2>",`<h2>Bansuri</h2><img src="${D}Flauta%20de%20viento.jpg" alt="Flauta de viento" onerror="this.remove()">`);
+function ver(){
+const h=location.hash.slice(1),n=+(h.match(/^cancion-(\d+)$/)||[])[1],s=S[n-1],a=document.getElementById("app");
+if(s){const v=V[n-1];
+a.innerHTML=`<h1>${s[0]}</h1>${I[n-1]?`<img src="${D}${encodeURIComponent(I[n-1])}.jpg" alt="Imagen de ${s[0]}" onerror="this.remove()">`:""}<p><strong>${s[1]}</strong></p><dl>${s[2].map(c=>{const[x,y]=c.split("|");return`<dt>${x}</dt><dd>${y}</dd>`}).join("")}</dl>${sec(s[3])}${v?`<p><a href="https://www.youtube.com/watch?v=${v}" target="_blank" rel="noopener">Ver el video en YouTube</a></p>`:""}<div class="pn">${n>1?`<a href="#cancion-${n-1}">Anterior: ${S[n-2][0]}</a>`:"<span></span>"}${n<15?`<a href="#cancion-${n+1}">Siguiente: ${S[n][0]}</a>`:'<a href="#inicio">Volver al inicio</a>'}</div>`}
+else if(h==="cultura")a.innerHTML=cultura;
+else if(h==="canciones")a.innerHTML=lista();
+else if(h==="fuentes")a.innerHTML=`<h1>Fuentes</h1>`+[["Gorillaz, sitio oficial","https://gorillaz.com/"],["Pitchfork: créditos completos de The Mountain (Monroe, 2026)","https://pitchfork.com/news/gorillaz-release-new-album-the-mountain-listen-and-read-the-full-credits/"],["Rolling Stone en Español: Albarn y Hewlett (Porter, 2025)","https://es.rollingstone.com/damon-albarn-y-jamie-hewlett-hablan-sobre-el-nuevo-album-de-gorillaz-the-mountain/"],["Consequence: anuncio del álbum (Sterling, 2025)","https://consequence.net/2025/09/gorillaz-new-album-the-mountain-the-happy-dictator/"],["Entrevista a Damon Albarn (video)","https://www.youtube.com/watch?v=miG7OXqfSFw"]].map(f=>`<p><a href="${f[1]}" target="_blank" rel="noopener">${f[0]}</a></p>`).join("")+"<p>Luarte Correa, F. (2012). El hinduismo: consideraciones históricas y conceptuales. Intus-Legere Historia, 6(1), 45–62.</p><p>Dalai Lama. (2018). An introduction to Buddhism: Teachings on the Four Noble Truths, The Eight Verses on Training the Mind, and the Lamp for the Path to Enlightenment. Shambhala Publications. <a href='https://www.shambhala.com/products/introduction-to-buddhism' target='_blank' rel='noopener'>Ver en Shambhala</a></p><p><a href='https://gorillaznews.livejournal.com/11140.html' target='_blank' rel='noopener'>Elliot, P. (2001). Hey hey we’re the monkeys! Q Magazine, reproducido en Gorillaz News</a></p>"+"<h2>Canciones</h2><p>Gorillaz. (2026). En The Mountain. Kong.</p><ul>"+S.map(s=>"<li>"+s[0]+"</li>").join("")+"</ul><h2>Videos</h2>"+[["The Mountain","a2IdAW2A1ug"],["The Happy Dictator (visualiser)","MG_npaLydKg"],["The Hardest Thing / Orange County","M910sjgb3gk"],["The God of Lying (visualiser)","kJChWUcesJ4"],["The Manifesto (visualiser)","6JIv1l96zN0"],["Damascus (visualiser)","BrPffpg9KFM"]].map(v=>`<p><a href="https://www.youtube.com/watch?v=${v[1]}" target="_blank" rel="noopener">Gorillaz: ${v[0]}</a></p>`).join("")+'<p><a href="https://www.youtube.com/@Gorillaz" target="_blank" rel="noopener">Canal de Gorillaz, incluido el video The Mountain, The Moon Cave and The Sad God (2026)</a></p><h2>Otras referencias citadas en el texto</h2><p>Sin enlace en el documento original.</p><ul>'+["Gorillaz lanza el álbum The Mountain y un cortometraje animado (El Universo)","El camino espiritual asentado en la India de Gorillaz en The Mountain (La Tercera)","Moving Mountains: Inside Gorillaz’s New Esoteric Animated Film (LBBOnline)","The Moon Cave (Gorillaz)","The Mountain, The Moon Cave and The Sad God (Animation World Network)","The Mountain, The Moon Cave and The Sad God (DesignCollector)","Gorillaz release Orange County (LiveWire Music)","Ravi Shankar: Legendary Indian Sitarist (IBTimes)","Defining the Sitar Tradition: Ravi Shankar and Nikhil Banerjee","Jaipur’s wedding bands strike a global chord (The Times of India)"].map(r=>"<li>"+r+"</li>").join("")+"</ul>";
+else a.innerHTML=`<div class="peak" aria-hidden="true"></div><h1>The Mountain</h1><p><strong>¿Cómo entender otra cultura por medio de un álbum?</strong></p><p>El álbum de Gorillaz fue para mí un choque cultural. En vez de alejarme, despertó la curiosidad por comprender sus referencias musicales, visuales y religiosas.</p><h2>¿Qué es Gorillaz?</h2><p>Damon Albarn y el ilustrador Jamie Hewlett se conocieron en 1990. En 1997, compartiendo apartamento, imaginaron una banda que cuestionara la industria musical y separara la música de la identidad física de sus integrantes.</p>${lista()}<h2>Conclusión</h2><p>Un álbum puede ser un medio para acercarse a otras culturas. Sus elementos indios no son solo estéticos; y fue importante distinguir entre lo documentado y mi interpretación personal.</p>`;
+scrollTo(0,0)}
+addEventListener("hashchange",ver);ver();
+</script>
+</body>
+</html>
